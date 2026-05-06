@@ -18,12 +18,10 @@ Ir para a página de produtos
 Abrir detalhe do primeiro produto
     Go To    ${URL}product_details/1
     Fechar anúncio se existir
+    Wait Until Element Is Visible    ${BTN_ADICIONAR_CARRINHO}    20s
 
 Adicionar primeiro produto ao carrinho
-    Abrir detalhe do primeiro produto
-    Fechar anúncio se existir
-    Wait Until Element Is Visible    ${BTN_ADICIONAR_CARRINHO}    20s
-    Click Element                    ${BTN_ADICIONAR_CARRINHO}
+    Click Element    ${BTN_ADICIONAR_CARRINHO}
 
 Clicar em ver carrinho
     Fechar anúncio se existir

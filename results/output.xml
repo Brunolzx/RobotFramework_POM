@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-05T22:23:04.641167" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-06T13:51:39.406507" rpa="false" schemaversion="5">
 <suite id="s1" name="ROBOT POM" source="c:\Users\Bruno\Desktop\QA\ROBOT POM">
 <suite id="s1-s1" name="Test" source="c:\Users\Bruno\Desktop\QA\ROBOT POM\test">
-<suite id="s1-s1-s1" name="Carrinho" source="c:\Users\Bruno\Desktop\QA\ROBOT POM\test\Carrinho.robot">
-<test id="s1-s1-s1-t1" name="Verificar quantidade do produto no carrinho" line="25">
+<suite id="s1-s1-s1" name="Logout" source="c:\Users\Bruno\Desktop\QA\ROBOT POM\test\logout.robot">
+<test id="s1-s1-s1-t1" name="Fazer logout com sucesso" line="11">
 <kw name="Abrir navegador" owner="commonPage" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:04.819223" level="INFO">Opening browser 'chrome' to base url 'https://www.automationexercise.com/'.</msg>
+<msg time="2026-05-06T13:51:39.586164" level="INFO">Opening browser 'chrome' to base url 'https://www.automationexercise.com/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-05-05T22:23:04.818883" elapsed="3.119802"/>
+<status status="PASS" start="2026-05-06T13:51:39.585876" elapsed="3.153489"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-05-05T22:23:07.938959" elapsed="0.019251"/>
+<status status="PASS" start="2026-05-06T13:51:42.739637" elapsed="0.021681"/>
 </kw>
 <kw name="Aceitar os termos" owner="commonPage">
 <kw name="Run Keyword And Ignore Error" owner="BuiltIn">
@@ -22,266 +22,155 @@
 <arg>${CONSENTIR}</arg>
 <arg>5s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-05-05T22:23:07.959519" elapsed="0.032322"/>
+<status status="PASS" start="2026-05-06T13:51:42.762783" elapsed="0.034659"/>
 </kw>
-<msg time="2026-05-05T22:23:07.992094" level="INFO">${resultado} = ('PASS', None)</msg>
+<msg time="2026-05-06T13:51:42.797687" level="INFO">${resultado} = ('PASS', None)</msg>
 <var>${resultado}</var>
 <arg>Wait Until Element Is Visible</arg>
 <arg>${CONSENTIR}</arg>
 <arg>5s</arg>
 <doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-05-05T22:23:07.959010" elapsed="0.033371"/>
+<status status="PASS" start="2026-05-06T13:51:42.762227" elapsed="0.035638"/>
 </kw>
 <if>
 <branch type="IF" condition="'${resultado[0]}' == 'PASS'">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:07.993358" level="INFO">Clicking button 'xpath=//button[@aria-label="Consentir"]'.</msg>
+<msg time="2026-05-06T13:51:42.799000" level="INFO">Clicking button 'xpath=//button[@aria-label="Consentir"]'.</msg>
 <arg>${CONSENTIR}</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-05-05T22:23:07.992993" elapsed="0.076300"/>
+<status status="PASS" start="2026-05-06T13:51:42.798601" elapsed="0.078836"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:07.992578" elapsed="0.076875"/>
+<status status="PASS" start="2026-05-06T13:51:42.798072" elapsed="0.079556"/>
 </branch>
-<status status="PASS" start="2026-05-05T22:23:07.992537" elapsed="0.076996"/>
+<status status="PASS" start="2026-05-06T13:51:42.798032" elapsed="0.079693"/>
 </if>
-<status status="PASS" start="2026-05-05T22:23:07.958580" elapsed="0.111026"/>
+<status status="PASS" start="2026-05-06T13:51:42.761742" elapsed="0.116078"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:04.818146" elapsed="3.251562"/>
+<status status="PASS" start="2026-05-06T13:51:39.585245" elapsed="3.292721"/>
 </kw>
-<kw name="Ir para a página de produtos" owner="produtosPage">
-<kw name="Clicar para abrir 'Products'" owner="commonPage" source_name="Clicar para abrir '${menu}'">
+<kw name="Clicar para abrir 'Signup / Login'" owner="commonPage" source_name="Clicar para abrir '${menu}'">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${HEADER}</arg>
 <arg>20s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-05-05T22:23:08.070955" elapsed="0.010824"/>
+<status status="PASS" start="2026-05-06T13:51:42.878796" elapsed="0.012557"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:08.082297" level="INFO">Clicking element 'xpath=//a[normalize-space(text())='Products']'.</msg>
+<msg time="2026-05-06T13:51:42.891977" level="INFO">Clicking element 'xpath=//a[normalize-space(text())='Signup / Login']'.</msg>
 <arg>xpath=//a[normalize-space(text())='${menu}']</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-05-05T22:23:08.081981" elapsed="2.569953"/>
+<status status="PASS" start="2026-05-06T13:51:42.891615" elapsed="2.524930"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:08.070581" elapsed="2.581537"/>
+<status status="PASS" start="2026-05-06T13:51:42.878373" elapsed="2.538416"/>
 </kw>
-<kw name="Fechar anúncio se existir" owner="commonPage">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<kw name="Select Frame" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:10.653339" level="INFO">Selecting frame 'name=google_vignette'.</msg>
-<msg time="2026-05-05T22:23:10.797411" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-30.png"&gt;&lt;img src="selenium-screenshot-30.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-05-05T22:23:10.797815" level="FAIL">Element with locator 'name=google_vignette' not found.</msg>
-<arg>name=google_vignette</arg>
-<doc>Sets frame identified by ``locator`` as the current frame.</doc>
-<status status="FAIL" start="2026-05-05T22:23:10.653033" elapsed="0.149468">Element with locator 'name=google_vignette' not found.</status>
-</kw>
-<msg time="2026-05-05T22:23:10.802720" level="INFO">${resultado} = ('FAIL', "Element with locator 'name=google_vignette' not found.")</msg>
-<var>${resultado}</var>
-<arg>Select Frame</arg>
-<arg>name=google_vignette</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-05-05T22:23:10.652693" elapsed="0.150129"/>
-</kw>
-<if>
-<branch type="IF" condition="'${resultado[0]}' == 'PASS'">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<arg>Click Element</arg>
-<arg>${BTN_FECHAR_ANUNCIO}</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:10.803407" elapsed="0.000145"/>
-</kw>
-<kw name="Unselect Frame" owner="SeleniumLibrary">
-<doc>Sets the main frame as the current frame.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:10.803711" elapsed="0.000118"/>
-</kw>
-<status status="NOT RUN" start="2026-05-05T22:23:10.802998" elapsed="0.000913"/>
-</branch>
-<status status="PASS" start="2026-05-05T22:23:10.802963" elapsed="0.001010"/>
-</if>
-<status status="PASS" start="2026-05-05T22:23:10.652360" elapsed="0.151671"/>
-</kw>
+<kw name="Preencher o campo email no login" owner="loginPage">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${PRIMEIRO_PRODUTO}</arg>
+<arg>${CAMPO_EMAIL}</arg>
 <arg>20s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-05-05T22:23:10.804168" elapsed="0.012651"/>
+<status status="PASS" start="2026-05-06T13:51:45.417605" elapsed="0.013831"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:08.070076" elapsed="2.746901"/>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-06T13:51:45.431995" level="INFO">Typing text 'Bruno@techlife.pt' into text field 'css=[data-qa="login-email"]'.</msg>
+<arg>${CAMPO_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-06T13:51:45.431663" elapsed="0.063492"/>
 </kw>
-<kw name="Adicionar primeiro produto ao carrinho" owner="produtosPage">
-<kw name="Abrir detalhe do primeiro produto" owner="produtosPage">
-<kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:10.818178" level="INFO">Opening url 'https://www.automationexercise.com/product_details/1'</msg>
-<arg>${URL}product_details/1</arg>
-<doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-05-05T22:23:10.817983" elapsed="1.284618"/>
+<arg>${LOGIN_EMAIL}</arg>
+<status status="PASS" start="2026-05-06T13:51:45.417187" elapsed="0.078281"/>
 </kw>
-<kw name="Fechar anúncio se existir" owner="commonPage">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<kw name="Select Frame" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:12.103928" level="INFO">Selecting frame 'name=google_vignette'.</msg>
-<msg time="2026-05-05T22:23:12.203242" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-31.png"&gt;&lt;img src="selenium-screenshot-31.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-05-05T22:23:12.203493" level="FAIL">Element with locator 'name=google_vignette' not found.</msg>
-<arg>name=google_vignette</arg>
-<doc>Sets frame identified by ``locator`` as the current frame.</doc>
-<status status="FAIL" start="2026-05-05T22:23:12.103695" elapsed="0.103588">Element with locator 'name=google_vignette' not found.</status>
-</kw>
-<msg time="2026-05-05T22:23:12.207491" level="INFO">${resultado} = ('FAIL', "Element with locator 'name=google_vignette' not found.")</msg>
-<var>${resultado}</var>
-<arg>Select Frame</arg>
-<arg>name=google_vignette</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.103300" elapsed="0.104307"/>
-</kw>
-<if>
-<branch type="IF" condition="'${resultado[0]}' == 'PASS'">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<arg>Click Element</arg>
-<arg>${BTN_FECHAR_ANUNCIO}</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:12.208193" elapsed="0.000184"/>
-</kw>
-<kw name="Unselect Frame" owner="SeleniumLibrary">
-<doc>Sets the main frame as the current frame.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:12.208568" elapsed="0.000103"/>
-</kw>
-<status status="NOT RUN" start="2026-05-05T22:23:12.207779" elapsed="0.000974"/>
-</branch>
-<status status="PASS" start="2026-05-05T22:23:12.207748" elapsed="0.001055"/>
-</if>
-<status status="PASS" start="2026-05-05T22:23:12.102922" elapsed="0.105937"/>
-</kw>
-<status status="PASS" start="2026-05-05T22:23:10.817721" elapsed="1.391264"/>
-</kw>
-<kw name="Fechar anúncio se existir" owner="commonPage">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<kw name="Select Frame" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:12.209983" level="INFO">Selecting frame 'name=google_vignette'.</msg>
-<msg time="2026-05-05T22:23:12.305339" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-32.png"&gt;&lt;img src="selenium-screenshot-32.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-05-05T22:23:12.305690" level="FAIL">Element with locator 'name=google_vignette' not found.</msg>
-<arg>name=google_vignette</arg>
-<doc>Sets frame identified by ``locator`` as the current frame.</doc>
-<status status="FAIL" start="2026-05-05T22:23:12.209736" elapsed="0.099764">Element with locator 'name=google_vignette' not found.</status>
-</kw>
-<msg time="2026-05-05T22:23:12.309707" level="INFO">${resultado} = ('FAIL', "Element with locator 'name=google_vignette' not found.")</msg>
-<var>${resultado}</var>
-<arg>Select Frame</arg>
-<arg>name=google_vignette</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.209431" elapsed="0.100473"/>
-</kw>
-<if>
-<branch type="IF" condition="'${resultado[0]}' == 'PASS'">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<arg>Click Element</arg>
-<arg>${BTN_FECHAR_ANUNCIO}</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:12.310626" elapsed="0.000142"/>
-</kw>
-<kw name="Unselect Frame" owner="SeleniumLibrary">
-<doc>Sets the main frame as the current frame.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:12.310987" elapsed="0.000141"/>
-</kw>
-<status status="NOT RUN" start="2026-05-05T22:23:12.310133" elapsed="0.001092"/>
-</branch>
-<status status="PASS" start="2026-05-05T22:23:12.310088" elapsed="0.001204"/>
-</if>
-<status status="PASS" start="2026-05-05T22:23:12.209170" elapsed="0.102192"/>
-</kw>
+<kw name="Preencher o campo password no login" owner="loginPage">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${BTN_ADICIONAR_CARRINHO}</arg>
+<arg>${CAMPO_PASSWORD}</arg>
 <arg>20s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.311504" elapsed="0.010347"/>
+<status status="PASS" start="2026-05-06T13:51:45.496498" elapsed="0.015542"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-06T13:51:45.512600" level="INFO">Typing text 'Teste1234!' into text field 'css=[data-qa="login-password"]'.</msg>
+<arg>${CAMPO_PASSWORD}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-06T13:51:45.512272" elapsed="0.069489"/>
+</kw>
+<arg>${LOGIN_PASSWORD}</arg>
+<status status="PASS" start="2026-05-06T13:51:45.495948" elapsed="0.085979"/>
+</kw>
+<kw name="Clicar no botão login" owner="loginPage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTNLOGIN}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-06T13:51:45.582703" elapsed="0.011807"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-06T13:51:45.595184" level="INFO">Clicking button 'css=[data-qa="login-button"]'.</msg>
+<arg>${BTNLOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-06T13:51:45.594799" elapsed="2.697054"/>
+</kw>
+<status status="PASS" start="2026-05-06T13:51:45.582280" elapsed="2.709786"/>
+</kw>
+<kw name="Verificar login com sucesso" owner="loginPage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGGEDIN_USER}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-06T13:51:48.292829" elapsed="0.013594"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-06T13:51:48.318044" level="INFO">Element 'xpath=//a[contains(text(),' Logged in as')]' is displayed.</msg>
+<arg>${LOGGEDIN_USER}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-06T13:51:48.306661" elapsed="0.011723"/>
+</kw>
+<status status="PASS" start="2026-05-06T13:51:48.292445" elapsed="0.026091"/>
+</kw>
+<kw name="Clicar no botão logout" owner="logoutPage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTNLOGOUT}</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-06T13:51:48.319298" elapsed="0.010016"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:12.322248" level="INFO">Clicking element 'xpath=//button[contains(.,'Add to cart')]'.</msg>
-<arg>${BTN_ADICIONAR_CARRINHO}</arg>
+<msg time="2026-05-06T13:51:48.330051" level="INFO">Clicking element 'xpath=//a[normalize-space(text())='Logout']'.</msg>
+<arg>${BTNLOGOUT}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.321998" elapsed="0.035033"/>
+<status status="PASS" start="2026-05-06T13:51:48.329600" elapsed="1.335720"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:10.817339" elapsed="1.539856"/>
+<status status="PASS" start="2026-05-06T13:51:48.318936" elapsed="1.346590"/>
 </kw>
-<kw name="Clicar em ver carrinho" owner="produtosPage">
-<kw name="Fechar anúncio se existir" owner="commonPage">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<kw name="Select Frame" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:12.358653" level="INFO">Selecting frame 'name=google_vignette'.</msg>
-<msg time="2026-05-05T22:23:12.463439" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-33.png"&gt;&lt;img src="selenium-screenshot-33.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-05-05T22:23:12.463676" level="FAIL">Element with locator 'name=google_vignette' not found.</msg>
-<arg>name=google_vignette</arg>
-<doc>Sets frame identified by ``locator`` as the current frame.</doc>
-<status status="FAIL" start="2026-05-05T22:23:12.358453" elapsed="0.108601">Element with locator 'name=google_vignette' not found.</status>
-</kw>
-<msg time="2026-05-05T22:23:12.467229" level="INFO">${resultado} = ('FAIL', "Element with locator 'name=google_vignette' not found.")</msg>
-<var>${resultado}</var>
-<arg>Select Frame</arg>
-<arg>name=google_vignette</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.358132" elapsed="0.109211"/>
-</kw>
-<if>
-<branch type="IF" condition="'${resultado[0]}' == 'PASS'">
-<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
-<arg>Click Element</arg>
-<arg>${BTN_FECHAR_ANUNCIO}</arg>
-<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:12.467943" elapsed="0.000198"/>
-</kw>
-<kw name="Unselect Frame" owner="SeleniumLibrary">
-<doc>Sets the main frame as the current frame.</doc>
-<status status="NOT RUN" start="2026-05-05T22:23:12.468310" elapsed="0.000093"/>
-</kw>
-<status status="NOT RUN" start="2026-05-05T22:23:12.467523" elapsed="0.000943"/>
-</branch>
-<status status="PASS" start="2026-05-05T22:23:12.467492" elapsed="0.001021"/>
-</if>
-<status status="PASS" start="2026-05-05T22:23:12.357881" elapsed="0.110679"/>
-</kw>
+<kw name="Verificar logout com sucesso" owner="logoutPage">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${BTN_VER_CARRINHO}</arg>
+<arg>${LOGIN_PAGE}</arg>
 <arg>20s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.468670" elapsed="0.217884"/>
+<status status="PASS" start="2026-05-06T13:51:49.666458" elapsed="0.013010"/>
 </kw>
-<kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:12.687053" level="INFO">Clicking element 'xpath=//u[text()='View Cart']'.</msg>
-<arg>${BTN_VER_CARRINHO}</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-05-05T22:23:12.686767" elapsed="0.931238"/>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-06T13:51:49.689036" level="INFO">Element 'css=.login-form' is displayed.</msg>
+<arg>${LOGIN_PAGE}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-06T13:51:49.679706" elapsed="0.009672"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:12.357494" elapsed="1.260685"/>
-</kw>
-<kw name="Verificar quantidade do produto" owner="carrinhoPage">
-<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>${QUANTIDADE_PRODUTO}</arg>
-<arg>20s</arg>
-<doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-05-05T22:23:13.619030" elapsed="0.013677"/>
-</kw>
-<kw name="Element Text Should Be" owner="SeleniumLibrary">
-<msg time="2026-05-05T22:23:13.633334" level="INFO">Verifying element 'css=.cart_quantity button' contains exact text '1'.</msg>
-<arg>${QUANTIDADE_PRODUTO}</arg>
-<arg>${quantidade_esperada}</arg>
-<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
-<status status="PASS" start="2026-05-05T22:23:13.632991" elapsed="0.020368"/>
-</kw>
-<arg>1</arg>
-<status status="PASS" start="2026-05-05T22:23:13.618552" elapsed="0.034977"/>
+<status status="PASS" start="2026-05-06T13:51:49.665964" elapsed="0.023578"/>
 </kw>
 <kw name="Fechar Navegador" owner="commonPage" type="TEARDOWN">
 <kw name="Close All Browsers" owner="SeleniumLibrary">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-05-05T22:23:13.654347" elapsed="2.109985"/>
+<status status="PASS" start="2026-05-06T13:51:49.690448" elapsed="2.136204"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:13.653946" elapsed="2.110608"/>
+<status status="PASS" start="2026-05-06T13:51:49.690034" elapsed="2.136866"/>
 </kw>
-<status status="PASS" start="2026-05-05T22:23:04.815954" elapsed="10.948802"/>
+<status status="PASS" start="2026-05-06T13:51:39.582927" elapsed="12.244281"/>
 </test>
-<status status="PASS" start="2026-05-05T22:23:04.681848" elapsed="11.085914"/>
+<status status="PASS" start="2026-05-06T13:51:39.445807" elapsed="12.384727"/>
 </suite>
-<status status="PASS" start="2026-05-05T22:23:04.679291" elapsed="11.090301"/>
+<status status="PASS" start="2026-05-06T13:51:39.442808" elapsed="12.390143"/>
 </suite>
-<status status="PASS" start="2026-05-05T22:23:04.644929" elapsed="11.126262"/>
+<status status="PASS" start="2026-05-06T13:51:39.410503" elapsed="12.427325"/>
 </suite>
 <statistics>
 <total>
@@ -292,7 +181,7 @@
 <suite>
 <stat name="ROBOT POM" id="s1" pass="1" fail="0" skip="0">ROBOT POM</stat>
 <stat name="Test" id="s1-s1" pass="1" fail="0" skip="0">ROBOT POM.Test</stat>
-<stat name="Carrinho" id="s1-s1-s1" pass="1" fail="0" skip="0">ROBOT POM.Test.Carrinho</stat>
+<stat name="Logout" id="s1-s1-s1" pass="1" fail="0" skip="0">ROBOT POM.Test.Logout</stat>
 </suite>
 </statistics>
 <errors>

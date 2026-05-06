@@ -11,9 +11,9 @@ Test Teardown    Fechar Navegador
 *** Test Cases ***
 
 Fazer um registo com sucesso
-    ${email}    Gerar email único
+    ${nome}    ${apelido}    ${email}    ${morada}    ${cidade}    ${estado}    ${zip}    ${telemovel}    Gerar dados de utilizador
     Clicar para abrir 'Signup / Login'
-    Preencher o campo name no registo
+    Preencher o campo name no registo     ${nome}
     Preencher o campo email no registo    ${email}
     Clicar no botão signup
     Selecionar o título                   Mr
@@ -21,8 +21,8 @@ Fazer um registo com sucesso
     Selecionar a data de nascimento       15    October    1993
     Subscrever newsletter
     Subscrever ofertas especiais
-    Preencher dados pessoais              Bruno    Moreira
-    Preencher morada
+    Preencher dados pessoais              ${nome}      ${apelido}
+    Preencher morada                      ${morada}    United States    ${estado}    ${cidade}    ${zip}    ${telemovel}
     Clicar em criar conta
     Verificar conta criada com sucesso
 

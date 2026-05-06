@@ -30,7 +30,8 @@ Verificar login com sucesso
 
 Verificar login sem sucesso
     Wait Until Element Is Visible    ${MSG_ERRO}    20s
-    Element Should Be Visible        ${MSG_ERRO}
+    Location Should Contain          /login
 
 Verificar permanece na página de login
-    Element Should Be Visible    ${BTNLOGIN}
+    Location Should Contain          /login
+    Page Should Not Contain Element  ${LOGGEDIN_USER}

@@ -29,4 +29,4 @@ Verificar email já existente
     Element Should Be Visible        ${MSG_EMAIL_EXISTENTE}
 
 Verificar permanece na página de signup
-    Element Should Be Visible    ${BTNSIGNUP}
+    Location Should Contain    /login

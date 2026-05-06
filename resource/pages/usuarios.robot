@@ -1,6 +1,6 @@
 *** Settings ***
 
-Library    FakerLibrary    locale=pt_PT
+Library    FakerLibrary
 
 *** Keywords ***
 
