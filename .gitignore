@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Robot Framework results / reports
+results/
+log.html
+report.html
+output.xml
+*.png
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
